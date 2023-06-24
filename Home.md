@@ -1,1 +1,1 @@
-Welcome to the Rhythm-Guard wiki!
+Welcome to the Rhythm-Guard!
