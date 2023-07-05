@@ -4,7 +4,7 @@
 
 | [Tasfia Tasnim](https://github.com/tasfiatasnimraisa) | [Mst. Rubaiya Raktin Raha](https://github.com/Raha111) | [Shrabanti Debnath](https://github.com/Shrabanti94) |
 |:---:|:---:|:---:|
-| <img src="https://github.com/Raha111/Rhythm-Guard/blob/master/1907102.jpg" width="550" height="550"> <br> Roll: 1907102 | <img src="https://github.com/Raha111/Rhythm-Guard/blob/master/WhatsApp%20Image%202023-07-06%20at%2012.46.19%20AM.jpeg" width="550" height="550"> <br> Roll: 1907111 | <img src="https://github.com/Raha111/Rhythm-Guard/blob/master/WhatsApp%20Image%202023-07-05%20at%2023.12.14.jpg" width="550" height="550"> <br> Roll: 1907094 |
+| <img src="https://github.com/Raha111/Rhythm-Guard/blob/master/1907102.jpg" width="450" height="450"> <br> Roll: 1907102 | <img src="https://github.com/Raha111/Rhythm-Guard/blob/master/WhatsApp%20Image%202023-07-06%20at%2012.46.19%20AM.jpeg" width="450" height="450"> <br> Roll: 1907111 | <img src="https://github.com/Raha111/Rhythm-Guard/blob/master/WhatsApp%20Image%202023-07-05%20at%2023.12.14.jpg" width="450" height="450"> <br> Roll: 1907094 |
 
 ## UML Diagram
 A UML diagram is a diagram based on the UML (Unified Modeling Language) with the purpose of visually representing a system along with its main actors, roles, actions, artifacts or classes, in order to better understand, alter, maintain, or document information about the system.
