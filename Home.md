@@ -32,15 +32,17 @@ A UML diagram is a diagram based on the UML (Unified Modeling Language) with the
 
 ![UML Design](https://github.com/Raha111/Rhythm-Guard/blob/master/uml-2.jpg)
 
+## Mockup:
+ ### Mockup For Rhythm-Guard:
+* [Click Here](https://github.com/Raha111/Rhythm-Guard/wiki/Mockup-Design)
+
 ## Javadoc:
  Here are the links for javadoc of Rhythm-Gaurd:
 
 * [MainModel](https://raha111.github.io/Rhythm-Guard/com/example/rhythym_guard/MainModel.html)
 * [UnitTest](https://raha111.github.io/Rhythm-Guard/com/example/rhythym_guard/Unit_Test.html)
 
-## Mockup:
- ### Mockup For Rhythm-Guard:
-* [Click Here](https://github.com/Raha111/Rhythm-Guard/wiki/Mockup-Design)
+
 ---
 **## Authors:**
 [Shrabanti](https://github.com/Shrabanti94),
