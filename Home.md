@@ -20,6 +20,10 @@ Rhythm Guard is an Android app designed to help you monitor and track your heart
 
 Rhythm Guard, is a user-friendly Android application designed to help individuals monitor their heart rate and blood pressure. As people become more health-conscious, tracking these vital signs becomes an essential part of daily life. With its intuitive user interface and comprehensive features, Rhythm Guard aims to be your ultimate heart assistant.
 
+* For early detection of health issue.
+* Fitness Tracking.
+* Prevention of diseases.
+
 ## App Demonstration Video:
 
  ### Rhythm-Guard App Demo:
