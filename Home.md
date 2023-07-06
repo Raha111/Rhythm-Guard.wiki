@@ -18,7 +18,8 @@ A UML diagram is a diagram based on the UML (Unified Modeling Language) with the
 
 ## Javadoc:
  Here are the links for javadoc of Rhythm-Gaurd:
-[MainModel](file:///C:/Users/hp/Desktop/New%20folder%20(4)/Rhythm-Guard/com/example/rhythym_guard/MainModel.html)
+
+[MainModel](https://Raha111.io/rhythym_guard/MainModel.html)
 
 
 [Mockup Design](https://github.com/Raha111/Rhythm-Guard/wiki/Mockup-Design)
