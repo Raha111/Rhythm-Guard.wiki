@@ -33,6 +33,9 @@ A UML diagram is a diagram based on the UML (Unified Modeling Language) with the
 ![UML Design](https://github.com/Raha111/Rhythm-Guard/blob/master/uml-2.jpg)
 
 ## Mockup:
+
+A mockup is a static design of a web page or application that features many of its final design elements but is not functional. A mockup is not as polished as a live page and typically includes some placeholder data.
+
  ### Mockup For Rhythm-Guard:
 * [Click Here](https://github.com/Raha111/Rhythm-Guard/wiki/Mockup-Design)
 
