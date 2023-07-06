@@ -8,7 +8,7 @@
 
 ## App Demonstration Video:
 
- ### Here is the demonstration of Rhythm-Guard:
+ ### Rhythm-Guard App Demo:
 * [CLick Here](https://www.youtube.com/watch?v=O1C07eYwEAI)
 
 ## UML Diagram
