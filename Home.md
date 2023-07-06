@@ -49,6 +49,10 @@ A UML diagram is a diagram based on the UML (Unified Modeling Language) with the
  ### UI Testing:
 * [CLick Here](https://www.youtube.com/watch?v=lb4IfOl0atM)
 
+## Task Distribution:
+
+* [CLick Here](https://github.com/users/Raha111/projects/1)
+
 
 ---
 **## Authors:**
