@@ -14,7 +14,7 @@ A UML diagram is a diagram based on the UML (Unified Modeling Language) with the
 ![UML Design](https://github.com/Raha111/Rhythm-Guard/blob/master/uml-2.jpg)
 
 
-
+[Mockup Design](https://github.com/Raha111/Rhythm-Guard/wiki/Mockup-Design)
 ---
 **## Authors:**
 [Shrabanti](https://github.com/Shrabanti94),
