@@ -42,6 +42,13 @@ A UML diagram is a diagram based on the UML (Unified Modeling Language) with the
 * [MainModel](https://raha111.github.io/Rhythm-Guard/com/example/rhythym_guard/MainModel.html)
 * [UnitTest](https://raha111.github.io/Rhythm-Guard/com/example/rhythym_guard/Unit_Test.html)
 
+## Testing Video(Unit,UI):
+
+ ### Unit Testing:
+* [CLick Here](https://www.youtube.com/watch?v=iav66Il8MS8)
+ ### UI Testing:
+* [CLick Here](https://www.youtube.com/watch?v=lb4IfOl0atM)
+
 
 ---
 **## Authors:**
